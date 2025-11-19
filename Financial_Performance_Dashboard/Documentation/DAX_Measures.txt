@@ -1,0 +1,7 @@
+DAX FORMULAS:
+
+Profit Margin = DIVIDE([Total Profit],[Total Sales],0) 
+Sales SPL Y = CALCULATE([Total Sales],SAMEPERIODLASTYEAR('Date Table'[Date]) )
+Total Profit = SUM(Data[Profit]) 
+Total Sales = SUM(Data[ Sales]) 
+Total Sales YTD = TOTALYTD([Total Sales],'Date Table'[Date]) 
